@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Bischoff;Tobias;;;
+FN:Tobias Bischoff
+ORG:Dell Technologies
+ADR;TYPE=WORK:Unterschweinstiege 10, 60549 Frankfurt am Main
+TITLE:Lead Architect / CTO Defense & Security
+TEL;TYPE=CELL:+4915116207030
+TEL;TYPE=WORK:
+TEL;TYPE=HOME:
+TEL;TYPE=MSG:
+EMAIL;TYPE=WORK:tobias.bischoff@dell.com
+URL;TYPE=Digital Business Card:https://card.tobiasbischoff.com
+URL:https://www.dell.com/de-de
+URL;TYPE=Website:https://www.dell.com/de-de
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/tobiasbischoff/
+URL;TYPE=Meeting:https://outlook.office.com/bookwithme/user/03786f0441c5407eb04fe83c754c58fd@dell.com?anonymous&ep=plink
+KEY;TYPE=PGP;ENCODING=b:
+NOTE:
+UID:EnBizCard-100146533
+END:VCARD
